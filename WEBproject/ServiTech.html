@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home Service</title>    
+    </head>
+    <body>
+ <!-- Navigation Menu -->
+<div class="top-right-menu">
+    <a href="#Index">HOME</a>
+    <a href="#Services">SERVICES</a>
+    <a href="#About">ABOUT US</a>
+    <a href="#Contact Us">CONTACT US</a>
+</div>
+<div class="welcome-section">
+    <h3 style="color: #4393ba;">Welcome to ServiTech</h3>
+    <p><b>Where quality meets convenience </B><br>"Welcome to ServiTech.<br>Your one-stop solution for all your home service needs."</p>
+</div>
+
+
+
+<style>
+ /*Style for the top right menu*/
+.top-right-menu {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+.top-right-menu a {
+    text-decoration: none;
+    color: White; 
+    margin-right: 30px;
+font-size:30px;
+font-family: Courier New;
+
+}
+
+
+/*Style for the welcome section*/
+.welcome-section {
+    background-image: url('Template2.png'); 
+    background-size: cover;
+    background-position: center; 
+    color: White;
+    text-align: center; 
+    padding: 40px;
+    height: 500px;
+}
+
+.welcome-section h3 {
+    font-size: 40px; 
+background-color: #89CFF0;
+padding: 2px 4px;
+display: inline-block; 
+font-family: "Comic Sans MS", sans-serif;
+ 
+}
+
+
+.welcome-section p {
+    font-size: 40px; 
+font-family: Courier New;
+
+}
+</style>
+
+
+<section id="About" class="about-section">
+<h3>About Us</h3>
+<p>Welcome to ServiTech, your trusted partner for all your home service needs. We're here to make your life easier by connecting you with skilled and certified electricians and plumbers.</p>
+At ServiTech, we believe in convenience, reliability, and top-quality service. Our user-friendly platform ensures that you can access the services you need right at your doorstep
+Our team is dedicated to providing you with a seamless and hassle-free experience. Whether it's electrical repairs or plumbing services, we've got you covered.
+Thank you for choosing ServiTech. We look forward to serving you and making your home a better place.</p>
+</section>
+
+
+<style>
+/*Style for the About Us section*/
+.about-section {
+    background-color:#89CFF0; 
+    padding: 20px; 
+    font-size: 25px;
+font-family: Courier New;
+text-align:center;
+}
+
+
+#About h3  {
+    background-color: White; 
+    display: inline; 
+    padding: 5px 30px; 
+font-family: "Comic Sans MS", sans-serif;
+font-size:30px;
+}
+</style>
+
+
+         <section id="Services">
+    <h2>Our Services</h2><br><br>
+    <div class="services-wrapper">
+        <div class="service">
+            <div class="service-image">
+                <img src="Elec.png" alt="Electrical Repairs" width="300" height="300">
+            </div>
+            <div class="service-text">
+                <h3>Electrical Repairs</h3>
+                <p style="font-family: Courier New; font-size:20px
+">Diagnose and fix electrical issues, faulty wiring, switches, and outlets.</p>
+            </div>
+            <a href="#" class="book-service-link" data-service="Electrical">Book Service</a>
+        </div>
+        <div class="service">
+            <div class="service-image">
+                <img src="Plumbing.png" alt="Plumbing Services" width="600" height="600">
+            </div>
+            <div class="service-text">
+                <h3 >Plumbing Services</h3>
+                <p style="font-family: Courier New;font-size:20px
+">Repair leaks, cracks, or burst pipes; replace old and damaged pipes.</p>
+            </div>
+            <a href="#" class="book-service-link" data-service="Plumbing">Book Service</a>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Form -->
+
+<!-- <div class="booking-form" id="booking-form" style="background-color:#4393ba";>
+    <h3 style="font-size:30px; font-family: Comic Sans MS", sans-serif;">Book a Service</h3>
+    <form action="#" method="post" style="font-family: Courier New;">
+        <label for="customer-name">Name of Customer:</label>
+        <input type="text" id="customer-name" name="customer-name" required><br>
+        <label for="service-type">Type of Service:</label>
+        <select id="service-type" name="service-type">
+            <option value="Electrical Repairs">Electrical Repairs</option>
+            <option value="Plumbing Services">Plumbing Services</option>
+        </select><br>
+        <label for="contact-number">Contact Number:</label>
+        <input type="tel" id="contact-number" name="contact-number" required><br>
+        <input type="submit" value="Submit">
+    </form></div> -->
+<!-- Booking Form -->-
+<div class="booking-form" id="booking-form" style="background-color:#4393ba;">
+    <h3 style="font-size:30px; font-family: Comic Sans MS, sans-serif;">Book a Service</h3>
+    <form action="webmain.php" method="post" style="font-family: Courier New;">
+        <label for="customer-name">Name of Customer:</label>
+        <input type="text" id="customer-name" name="customer-name" required><br>
+        <label for="service-type">Type of Service:</label>
+        <select id="service-type" name="service-type">
+            <option value="Electrical Repairs">Electrical Repairs</option>
+            <option value="Plumbing Services">Plumbing Services</option>
+        </select><br>
+        <label for="contact-number">Contact Number:</label>
+        <input type="tel" id="contact-number" name="contact-number" required><br>
+        <input type="submit" value="Submit">
+    </form>
+</div>
+
+
+<style>
+/*Style for the services wrapper*/
+.services-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px; 
+}
+
+/*Style for the service containers*/ 
+.service {
+    flex: 1;
+    max-width: calc(50% - 10px); 
+    border: 1px solid #ddd; 
+    padding: 20px;
+    text-align: left;
+    box-sizing: border-box;
+    position: relative; 
+}
+
+
+/*Style for the "Book Service" link*/
+.book-service-link {
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+    background-color: #89CFF0;
+    color: Black;
+    padding: 7px,10px ;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/*Style for the booking form*/ 
+.booking-form {
+    background-color: #f0f0f0;
+    padding: 20px;
+    text-align: center;
+    display: none; 
+}
+
+</style>
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const bookServiceLinks = document.querySelectorAll(".book-service-link");
+   const bookingForm = document.getElementById("booking-form");
+
+        bookServiceLinks.forEach(link => {
+            link.addEventListener("click", function(event) {
+                event.preventDefault();
+                const serviceName = this.getAttribute("data-service");
+                const serviceTypeInput = bookingForm.querySelector("#service-type");
+                serviceTypeInput.value = serviceName;
+                bookingForm.style.display = "block";
+            });
+        });
+
+        // Handle form submission
+        bookingForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+            const customerName = this.querySelector("#customer-name").value;
+            const serviceType = this.querySelector("#service-type").value;
+            
+            // Display a confirmation message
+            const confirmationMessage = `Service booked: ${serviceType}\nCustomer Name: ${customerName}`;
+            alert(confirmationMessage);
+            
+            // Reset the form and hide it
+            this.reset();
+            this.style.display = "none";
+        });
+    });
+</script>
+
+
+
+
+<style>
+	/*Style for the Services section*/ 
+#Services {
+    background-color: #4393ba; 
+    padding: 20px;
+    text-align: center; 
+}
+
+/*Style for the service containers*/ 
+.service {
+    display: flex;
+    align-items: flex-start;  
+    margin-bottom: 20px; 
+}
+
+/*Style for the service images*/ 
+.service img {
+    max-width: 200px; 
+    height: auto; 
+    margin-right: 10px; 
+}
+
+/*Style for service headings*/ 
+.service-text h3 {
+    font-size:25px; 
+    margin-top: 0; 
+font-family: "Comic Sans MS", sans-serif;
+
+}
+#Services h2 {
+    background-color: White; 
+    display: inline; 
+    padding: 5px 30px; 
+margin-bottom: 20px;
+font-family: "Comic Sans MS", sans-serif;
+font-size:30px;
+
+}
+
+</style>
+
+
+
+ <section id="Contact Us">
+ <h2 style="background-color: White; margin-bottom: 20px;">Contact Us</h2>
+    <p style="font-family: Courier New; font-size:20px;">If you have any questions or need assistance, please don't hesitate to get in touch with us. We're here to help!
+    You can reach us via email:<br>
+ <a href="mailto:info@servitech.com">info@servitech.com</a><br>
+    Or you can give us a call:
+ Phone: +919876543210<br>
+    We look forward to hearing from you and providing the best assistance for your home service needs.</p>
+</section>
+
+
+
+
+<style>
+
+/*Style for the Contact Us section*/ 
+#Contact\ Us {
+background-color:#89CFF0;
+text-align: center; 
+padding:10px;
+}
+
+/*Style for the contact content within the section*/ 
+#Contact\ Us h2 {
+    font-size:30px; 
+font-family: "Comic Sans MS", sans-serif;
+max-width:300px;
+margin: 0 auto; 
+padding: 10px;
+
+}
+
+/*Style for the email link*/ 
+#Contact\ Us a {
+    color: #00f; 
+    text-decoration: none; 
+    font-weight: bold; 
+    font-style: italic;
+}
+
+</style>
+
+
+
+
+
+               <section id="Feedback" style="text-align: center; background-color: #4393ba;padding:30px;">
+    <h3 style="font-size: 30px; font-family: Comic Sans MS, sans-serif; background-color: White;
+max-width: 300px; margin: 0 auto;">Feedback Form</h3>
+    <form action="#" method="post" class="feedback-form" style="font-family: Courier New; font-size:20px;margin-top: 20px;">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br>
+
+        <label for="address">Address:</label>
+        <input type="text" id="address" name="address" required><br>
+
+        <label for="contact">Contact Number:</label>
+        <input type="tel" id="contact" name="contact" required><br>
+
+        <label for="feedback">Feedback:</label><br>
+        <textarea id="feedback" name="feedback" rows="4" cols="50" required></textarea><br>
+
+        <input type="submit" style="font-family: Courier New; font-size:20px;" value="Submit">
+    </form>
+</section>
+
+
+
+
+<style>
+/* Style for the feedback form */
+.feedback-form {
+   margin:  auto; 
+margin-top: auto;
+    max-width: 500px; 
+    padding: 20px;
+    background-color:#89CFF0 ; 
+}
+
+/* Style for the labels */
+.feedback-form label {
+    width: 100px; 
+    display: inline-block; 
+    text-align: right; 
+    margin-right: 10px; 
+}
+
+/* Style for the submit button */
+.feedback-form input[type="submit"] {
+    background-color:#4393ba ; 
+    color: #fff; 
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px; 
+    font-family: Courier New; 
+}
+
+/* Style for the text area */
+.feedback-form textarea {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 18px; 
+    font-family: Courier New; 
+}
+</style>
+
+
+
+
+<script>
+// JavaScript code to handle form submission and display alert
+document.addEventListener("DOMContentLoaded", function() {
+    const feedbackForm = document.querySelector(".feedback-form");
+
+    feedbackForm.addEventListener("submit", function(event) {
+        event.preventDefault(); // Prevent the default form submission
+        
+        // Display a confirmation message in an alert
+        alert("Feedback submitted! Thank you for your feedback.");
+
+        // Reset the form after submission
+        this.reset();
+    });
+});
+</script>
+
+    </body>
+    
+
+</html>
